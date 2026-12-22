@@ -1,0 +1,68 @@
+.{
+    margin: ;
+    padding:10px ;
+    box-sizing: border-box;
+    
+}
+
+
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+/* Navbar */
+.navbar {
+    background-color: darkslategray;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+/* Banner */
+.banner {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 80px;
+}
+
+.banner button {
+    background-color: orange;
+    padding: 10px 20px;
+    border: none;
+}
+
+/* Images */
+.images {
+    text-align: center;
+    padding: 30px;
+    background-color: whitesmoke;
+}
+
+.images img {
+    width: 250px;
+    height: 180px;
+    margin: 10px;
+}
+
+/* Footer */
+footer {
+    background-color: darkslategray;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
